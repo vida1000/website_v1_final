@@ -1,0 +1,166 @@
+/*********** Mobil *********/
+
+/***** galleri *****/
+.grid_1-1-1-1 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.apple {
+  grid-column: span 2;
+}
+.code {
+  grid-column: span 2;
+}
+.mac {
+  grid-column: span 2;
+}
+
+.keyboard {
+  grid-column: span 2;
+}
+
+/********** KNAP TIL 'MIN COMPUTER' ************/
+.indexgrid_2-1 .a_forside {
+  display: inline-block;
+  width: 26%;
+  padding: 10px;
+  margin-block: 20px;
+  border-radius: 10px;
+  background-color: #87007b;
+  background-image: linear-gradient(rgb(195, 101, 176), rgb(233, 205, 234));
+  text-align: center;
+  color: white;
+  font-family: Zalando Sans Expanded;
+  font-size: 1rem;
+  text-decoration: none;
+}
+
+/*********** Desktop *********/
+@media (min-width: 800px) {
+  /********* hoverknap til 'min computer ********/
+
+  .indexgrid_2-1 .a_forside:hover {
+    color: rgb(255, 255, 255);
+    background-image: linear-gradient(rgb(174, 0, 139), rgb(225, 156, 227));
+  }
+
+  /********* index *******/
+  .indexgrid_2-1 {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 20px;
+  }
+
+  .indexgrid_1-1 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+  .dlgrid_1-1 {
+    display: grid;
+    grid-column: 1;
+    grid-row: 2;
+  }
+
+  .computer {
+    grid-column: 1 / span 1;
+    grid-row: 1;
+  }
+
+  .windows {
+    grid-column: 2 / span 1;
+    grid-row: 1;
+  }
+
+  .tablet {
+    grid-column: 1 / span 1;
+    grid-row: 2;
+  }
+
+  .smartphone {
+    grid-column: 2 / span 1;
+    grid-row: 2;
+  }
+
+  .billede {
+    order: -1;
+  }
+
+  /******* Min computer **********/
+  .grid_1-1 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+
+  /********* operativsystemer ********/
+
+  .grid_5-3 {
+    display: grid;
+    grid-template-columns: 5fr 3fr;
+    gap: 20px;
+  }
+  .grid_2-3 {
+    display: grid;
+    grid-template-columns: 2fr 3fr;
+    gap: 20px;
+  }
+
+  .grid_3-2 {
+    display: grid;
+    grid-template-columns: 3fr 2fr;
+    gap: 20px;
+  }
+  .os_tekst {
+    order: -1;
+    max-width: 500px;
+  }
+
+  /*********** Komponenter ***********/
+
+  .grid_1-1-1 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+  }
+
+  .flex_col {
+    display: flex;
+    flex-direction: column;
+  }
+  .flex_col :last-child {
+    margin-top: auto;
+  }
+
+  /************* Galleri *************/
+  .grid_1-1-1-1 {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    padding: 10px;
+
+    img {
+      align-self: stretch;
+      object-fit: fill;
+    }
+
+    .apple {
+      grid-column: 1 / span 2;
+      grid-row: 1 / span 2;
+    }
+    .code {
+      grid-column: 3 / span 2;
+      grid-row: 2 / span 1;
+    }
+    .mac {
+      grid-column: 1 / span 1;
+      grid-row: 3 / span 1;
+    }
+    .keyboard {
+      grid-column: 2 / span 3;
+      grid-row: 3 / span 1;
+    }
+  }
+}
